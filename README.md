@@ -16,7 +16,7 @@ Speak while it works. Change your mind mid-task. See every move.
 
 <sub>Recorded with Gemini Pro Helium Low. The montage includes cuts, but all footage plays at real-time speed.</sub>
 
-**[Watch the full demo on YouTube](https://youtu.be/T0ufoQ_AD7Q)**
+
 
 </div>
 
